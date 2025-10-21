@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\newsarticles\\_editpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\newsarticles\\_editpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\controllers\\newsarticlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\controllers\\newsarticlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\newsarticles\\_createpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\newsarticles\\_createpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\newsarticles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\newsarticles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\accounts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\accounts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\repository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|solutionrelative:repository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|solutionrelative:repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\repository\\systemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|solutionrelative:repository\\systemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\repository\\isystemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|solutionrelative:repository\\isystemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{865CF9FD-6F79-40FD-B596-6F0D39B27F5B}|DataAccess\\DataAccess.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\dataaccess\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{865CF9FD-6F79-40FD-B596-6F0D39B27F5B}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{865CF9FD-6F79-40FD-B596-6F0D39B27F5B}|DataAccess\\DataAccess.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\dataaccess\\context\\funewsmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{865CF9FD-6F79-40FD-B596-6F0D39B27F5B}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\context\\funewsmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\repository\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|solutionrelative:repository\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\repository\\newsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|solutionrelative:repository\\newsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\views\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\views\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\nguyenthimynumvc\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7441E7A7-C55D-4BF6-AAED-0D1A9AB17DCA}|NguyenThiMyNuMVC\\NguyenThiMyNuMVC.csproj|solutionrelative:nguyenthimynumvc\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|d:\\prn222\\nguyenthimynu_se18c_a01\\repository\\inewsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F789F9E-419E-4F54-83D9-45A949DB9FED}|Repository\\Repository.csproj|solutionrelative:repository\\inewsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_EditPartial.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\NewsArticles\\_EditPartial.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\NewsArticles\\_EditPartial.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\NewsArticles\\_EditPartial.cshtml*",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\NewsArticles\\_EditPartial.cshtml*",
+              "ViewState": "AgIAACUAAAAAAAAAAAAlwDIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T15:02:48.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_CreatePartial.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\NewsArticles\\_CreatePartial.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\NewsArticles\\_CreatePartial.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\NewsArticles\\_CreatePartial.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\NewsArticles\\_CreatePartial.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T14:40:25.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NewsArticlesController.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\NewsArticlesController.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Controllers\\NewsArticlesController.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\NewsArticlesController.cs",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Controllers\\NewsArticlesController.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAYwK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T02:22:13.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T02:15:55.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\NewsArticles\\Index.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\NewsArticles\\Index.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\NewsArticles\\Index.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\NewsArticles\\Index.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAFsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T02:04:43.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\Profile\\Index.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwCkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T02:03:25.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T19:14:46.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\Login\\Index.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T19:14:36.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:12:58.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T19:12:23.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ICategoryRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\ICategoryRepository.cs",
+              "RelativeToolTip": "Repository\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:11:28.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Accounts\\Index.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\Accounts\\Index.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\Accounts\\Index.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\Accounts\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwD4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T19:10:03.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Controllers\\AccountsController.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:09:26.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SystemAccountRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\SystemAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\SystemAccountRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\SystemAccountRepository.cs",
+              "RelativeToolTip": "Repository\\SystemAccountRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:08:57.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ISystemAccountRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\ISystemAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ISystemAccountRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\ISystemAccountRepository.cs",
+              "RelativeToolTip": "Repository\\ISystemAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:08:35.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:00:57.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FunewsManagementContext.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\DataAccess\\Context\\FunewsManagementContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Context\\FunewsManagementContext.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\DataAccess\\Context\\FunewsManagementContext.cs",
+              "RelativeToolTip": "DataAccess\\Context\\FunewsManagementContext.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAgwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:56:53.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\CategoryRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\CategoryRepository.cs",
+              "RelativeToolTip": "Repository\\CategoryRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:42:13.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TagRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\TagRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\TagRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\TagRepository.cs",
+              "RelativeToolTip": "Repository\\TagRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:38:16.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\News\\Details.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Views\\News\\Details.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Views\\News\\Details.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Views\\News\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:13:54.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Controllers\\NewsController.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:12:20.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NewsArticleRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\NewsArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\NewsArticleRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\NewsArticleRepository.cs",
+              "RelativeToolTip": "Repository\\NewsArticleRepository.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAApwEcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:57:22.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "INewsArticleRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\INewsArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\INewsArticleRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\Repository\\INewsArticleRepository.cs",
+              "RelativeToolTip": "Repository\\INewsArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:57:08.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\DataAccess\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Models\\Category.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\DataAccess\\Models\\Category.cs",
+              "RelativeToolTip": "DataAccess\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:52:44.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\appsettings.json",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\appsettings.json",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T17:05:55.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Program.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuMVC\\Program.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A01\\NguyenThiMyNuMVC\\Program.cs",
+              "RelativeToolTip": "NguyenThiMyNuMVC\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:05:54.25Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

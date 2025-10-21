@@ -1,0 +1,108 @@
+﻿@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+@{
+    // Lấy thông tin vai trò và trang hiện tại một lần để code gọn hơn
+    var userRole = Context.Session.GetString("Role");
+    var currentController = ViewContext.RouteData.Values["controller"]?.ToString();
+    var currentAction = ViewContext.RouteData.Values["action"]?.ToString();
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - FUNews</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-controller="Home" asp-action="Index"><i class="bi bi-newspaper"></i> FUNews</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link @(currentController == "News" ? "active" : "")" asp-controller="News" asp-action="Index"><i class="bi bi-globe"></i> Public News</a>
+                        </li>
+
+                        @if (userRole == "Admin" || userRole == "Staff")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "Home" ? "active" : "")" asp-controller="Home" asp-action="Index"><i class="bi bi-house-door-fill"></i> Dashboard</a>
+                            </li>
+                        }
+
+                        @if (userRole == "Admin")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "Accounts" ? "active" : "")" asp-controller="Accounts" asp-action="Index"><i class="bi bi-people-fill"></i> Manage Accounts</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "Reports" ? "active" : "")" asp-controller="Reports" asp-action="Index"><i class="bi bi-file-earmark-bar-graph-fill"></i> Reports</a>
+                            </li>
+                        }
+
+                        @if (userRole == "Staff")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "Categories" ? "active" : "")" asp-controller="Categories" asp-action="Index"><i class="bi bi-tags-fill"></i> Manage Categories</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "NewsArticles" && currentAction != "MyArticles" ? "active" : "")" asp-controller="NewsArticles" asp-action="Index"><i class="bi bi-file-earmark-text-fill"></i> Manage News</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "NewsArticles" && currentAction == "MyArticles" ? "active" : "")" asp-controller="NewsArticles" asp-action="MyArticles"><i class="bi bi-journal-text"></i> My Articles</a>
+                            </li>
+                        }
+                    </ul>
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        @if (!string.IsNullOrEmpty(Context.Session.GetString("UserEmail")))
+                        {
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-circle"></i> @Context.Session.GetString("UserEmail")
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                                    @if (userRole == "Staff")
+                                    {
+                                        <li><a class="dropdown-item" asp-controller="Profile" asp-action="Index"><i class="bi bi-person-badge"></i> My Profile</a></li>
+                                        <li><hr class="dropdown-divider"></li>
+                                    }
+                                    <li>
+                                        <a class="dropdown-item text-danger" asp-controller="Login" asp-action="Logout"><i class="bi bi-box-arrow-right"></i> Logout</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Login" asp-action="Index"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container mt-4">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <footer class="mt-auto footer border-top text-muted bg-light py-3">
+        <div class="container text-center">
+            &copy; @DateTime.Now.Year - FUNewsManagementSystem
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

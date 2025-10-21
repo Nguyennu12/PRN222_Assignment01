@@ -1,0 +1,18 @@
+﻿@model DataAccess.Models.NewsArticle
+
+<form id="deleteArticleForm" asp-action="Delete" method="post">
+    <div class="modal-header bg-danger text-white">
+        <h5 class="modal-title">Delete Article</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div>
+    <div class="modal-body">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="NewsArticleId" />
+        <p>Are you sure you want to delete the article titled "<strong>@Model.NewsTitle</strong>"?</p>
+        <p class="text-danger">This action cannot be undone.</p>
+    </div>
+    <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="submit" class="btn btn-danger">Delete</button>
+    </div>
+</form>
